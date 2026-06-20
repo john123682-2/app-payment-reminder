@@ -1,0 +1,6 @@
+{
+  "name": "Live Excel Task Manager",
+  "description": "A collaborative task manager synced with live Excel exports, custom PDF reports, and automated email updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
